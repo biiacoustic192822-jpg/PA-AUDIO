@@ -1,0 +1,26 @@
+{
+  "brand": "P.A Phương Anh",
+  "company": "Phương Anh Electronics",
+  "slogan": "Loa karaoke chính hãng",
+  "phone": "0909.0153.01",
+  "zalo": "https://zalo.me/0909015301",
+  "email": "kdphuonganh@gmail.com",
+  "address": "189 Nguyễn Văn Ràng, Phước Lộc, Nhà Bè, TP. Hồ Chí Minh",
+  "website": "phuonganhelectronics.com.vn",
+  "regions": [
+    {
+      "name": "Hà Nội & Miền Bắc",
+      "phone": "090.3405.066"
+    },
+    {
+      "name": "Đà Nẵng & Miền Trung",
+      "person": "Dưỡng",
+      "phone": "0902.95.95.42"
+    },
+    {
+      "name": "Sài Gòn & Miền Nam",
+      "person": "Vũ",
+      "phone": "0902.76.76.41"
+    }
+  ]
+}

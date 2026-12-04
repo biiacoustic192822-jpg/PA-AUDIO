@@ -1,0 +1,1154 @@
+{
+  "categories": [
+    {
+      "key": "xachtay",
+      "name": "Loa du lịch – xách tay"
+    },
+    {
+      "key": "don",
+      "name": "Loa kéo bass đơn"
+    },
+    {
+      "key": "doi",
+      "name": "Loa kéo bass đôi"
+    },
+    {
+      "key": "tronbo",
+      "name": "Trọn bộ dàn chỉnh"
+    }
+  ],
+  "items": [
+    {
+      "id": "pa-2100r",
+      "name": "PA 2100 Reverb",
+      "cat": "xachtay",
+      "badge": "Du lịch",
+      "image": "images/pa-2100r.webp",
+      "thumb": "images/pa-2100r-sm.webp",
+      "featured": false,
+      "price": 2990000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Mang âm nhạc theo mỗi hành trình",
+      "chips": [
+        "Bass 20cm",
+        "600W",
+        "Pin 3600mAh"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "600W PM.PO – Class D"
+        },
+        {
+          "k": "Bass",
+          "v": "20cm (màng full, chịu nhiệt)"
+        },
+        {
+          "k": "Treble",
+          "v": "250 ×1"
+        },
+        {
+          "k": "Pin",
+          "v": "3600mAh"
+        },
+        {
+          "k": "Kích thước",
+          "v": "30 × 25 × 20 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "6 kg"
+        }
+      ],
+      "features": [
+        "Bọc da cao cấp",
+        "Vang số chống hú",
+        "Sáng tiếng, nhẹ ca",
+        "Nhỏ gọn cho gia đình – du lịch"
+      ],
+      "colors": [
+        "Xanh navy",
+        "Vân gỗ sáng",
+        "Nâu hoa văn"
+      ]
+    },
+    {
+      "id": "pa-1600r",
+      "name": "PA 1600R",
+      "cat": "xachtay",
+      "badge": "800W",
+      "image": "images/pa-1600r.webp",
+      "thumb": "images/pa-1600r-sm.webp",
+      "featured": false,
+      "price": 4500000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Mạnh từ Bass – Sáng từ Treble",
+      "chips": [
+        "Bass 16cm ×2",
+        "800W",
+        "Ắc quy 9Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "800W PM.PO – Class D"
+        },
+        {
+          "k": "Bass",
+          "v": "16cm ×2 (từ 140, coil 51)"
+        },
+        {
+          "k": "Treble",
+          "v": "Titan"
+        },
+        {
+          "k": "Mạch",
+          "v": "Reverb DSP – hiệu ứng vang số"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "9Ah, sạc tự động"
+        },
+        {
+          "k": "Kết nối",
+          "v": "Bluetooth 5.2 · AUX · HDMI · Optical"
+        },
+        {
+          "k": "Nguồn",
+          "v": "220V · 20Hz – 20kHz"
+        },
+        {
+          "k": "Kích thước",
+          "v": "45 × 24 × 24 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "10 kg"
+        }
+      ],
+      "features": [
+        "Loa xách tay karaoke cao cấp",
+        "Micro UHF chống hú",
+        "Tay cầm chắc chắn",
+        "Phù hợp du lịch – gia đình"
+      ],
+      "colors": [
+        "Đen – lưới vàng"
+      ]
+    },
+    {
+      "id": "pa-808",
+      "name": "PA 808",
+      "cat": "xachtay",
+      "badge": "1.500W",
+      "image": "images/pa-808.webp",
+      "thumb": "images/pa-808-sm.webp",
+      "featured": false,
+      "price": 6890000,
+      "priceLabel": "Giá niêm yết từ",
+      "tagline": "Mang âm nhạc đi muôn nơi – chỉ cần bạn thích",
+      "chips": [
+        "Bass 20cm ×2",
+        "1.500W",
+        "3 đường tiếng"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "1.500W PM.PO – Class D"
+        },
+        {
+          "k": "Bass",
+          "v": "20cm ×2 (coil 35, từ 120)"
+        },
+        {
+          "k": "Mid",
+          "v": "8cm ×4 hoặc 16cm ×2"
+        },
+        {
+          "k": "Treble",
+          "v": "Titan ×1 + còi 250 ×1"
+        },
+        {
+          "k": "Kết nối",
+          "v": "Bluetooth 5.1 · USB · Optical · HDMI ARC · AUX"
+        },
+        {
+          "k": "Phiên bản",
+          "v": "Sơn chống trầy 6.890.000đ · Bọc da 6.990.000đ · Bọc da + 2 trung 16cm 6.990.000đ"
+        },
+        {
+          "k": "Kích thước",
+          "v": "54 × 27 × 32 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "18 kg"
+        }
+      ],
+      "features": [
+        "Reverb DSP – Echo độc lập, dễ chỉnh dễ hát",
+        "Mặt chỉnh nằm trên",
+        "Micro UHF chống hú, khóa tần số độc lập",
+        "Sạc tự động (Auto charge)"
+      ],
+      "colors": [
+        "Sơn chống trầy nâu đen",
+        "Bọc da vân gỗ"
+      ]
+    },
+    {
+      "id": "pa-4100-lite",
+      "name": "PA 4100 Lite",
+      "cat": "don",
+      "badge": "",
+      "image": "images/pa-4100-lite.webp",
+      "thumb": "images/pa-4100-lite-sm.webp",
+      "featured": false,
+      "price": 6950000,
+      "priceLabel": "Giá bán lẻ",
+      "tagline": "Nhỏ gọn – Hát hay mỗi ngày",
+      "chips": [
+        "Bass 40cm",
+        "1.300W",
+        "Pin 14Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "1.300W PM.PO"
+        },
+        {
+          "k": "Bass",
+          "v": "40cm ×1"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×1"
+        },
+        {
+          "k": "Treble",
+          "v": "250 ×1"
+        },
+        {
+          "k": "Pin",
+          "v": "14Ah 12V, sạc tự động"
+        },
+        {
+          "k": "Kết nối",
+          "v": "USB · Bluetooth · Optical · HDMI ARC · AUX"
+        },
+        {
+          "k": "Kích thước",
+          "v": "45 × 47 × 79 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "40 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Micro giảm hú",
+        "Bluetooth · USB · Optical",
+        "Pin 14Ah, sạc tự động"
+      ],
+      "colors": [
+        "Vàng – Đỏ",
+        "Bạc – Đỏ"
+      ]
+    },
+    {
+      "id": "pa-807",
+      "name": "PA 807 Reverb",
+      "cat": "xachtay",
+      "badge": "Bọc da",
+      "image": "images/pa-807.webp",
+      "thumb": "images/pa-807-sm.webp",
+      "featured": false,
+      "price": 6950000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Loa du lịch karaoke cao cấp – bọc da sang trọng",
+      "chips": [
+        "Bass 20cm ×2",
+        "1.000W",
+        "Pin LiFePO4"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "1.000W PM.PO – Class D"
+        },
+        {
+          "k": "Bass",
+          "v": "20cm ×2"
+        },
+        {
+          "k": "Treble",
+          "v": "250 + Dome"
+        },
+        {
+          "k": "Hệ loa",
+          "v": "4 loa 3 đường tiếng"
+        },
+        {
+          "k": "Pin",
+          "v": "12.8V – 6.000mAh LiFePO4 hoặc 3.600mAh Lithium"
+        },
+        {
+          "k": "Kết nối",
+          "v": "Bluetooth 5.2 · HDMI ARC · Optical · USB · AUX 3.5mm"
+        },
+        {
+          "k": "Kích thước",
+          "v": "52 × 33 × 29 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "17 kg"
+        }
+      ],
+      "features": [
+        "Reverb DSP – vang số, nâng giọng hát",
+        "Micro UHF chống hú, khóa tần số độc lập",
+        "Dàn chỉnh nằm trên",
+        "Karaoke – nghe nhạc – du lịch – trang trí"
+      ],
+      "colors": [
+        "Vàng",
+        "Đen",
+        "Xám"
+      ]
+    },
+    {
+      "id": "pa-4100-reverb",
+      "name": "PA 4100 Reverb",
+      "cat": "don",
+      "badge": "",
+      "image": "images/pa-4100-reverb.webp",
+      "thumb": "images/pa-4100-reverb-sm.webp",
+      "featured": true,
+      "price": 7990000,
+      "priceLabel": "Giá bán lẻ",
+      "tagline": "Nhỏ gọn – Hát hay mỗi ngày",
+      "chips": [
+        "Bass 40cm",
+        "1.500W",
+        "Pin 14Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "1.500W PM.PO"
+        },
+        {
+          "k": "Bass",
+          "v": "40cm ×1"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×1"
+        },
+        {
+          "k": "Treble",
+          "v": "250 ×1"
+        },
+        {
+          "k": "Pin",
+          "v": "14Ah 12V, sạc tự động"
+        },
+        {
+          "k": "Kết nối",
+          "v": "USB · Bluetooth · Optical · HDMI ARC · AUX"
+        },
+        {
+          "k": "Kích thước",
+          "v": "45 × 47 × 79 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "40 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Micro giảm hú",
+        "Bluetooth · USB · Optical",
+        "Pin 14Ah, sạc tự động"
+      ],
+      "colors": [
+        "Bạc – Đỏ",
+        "Vàng – Đỏ"
+      ]
+    },
+    {
+      "id": "pa-4300r",
+      "name": "PA 4300R Reverb",
+      "cat": "don",
+      "badge": "Nắp mica",
+      "image": "images/pa-4300r.webp",
+      "thumb": "images/pa-4300r-sm.webp",
+      "featured": false,
+      "price": 7990000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Hát hay – Hiệu ứng vang chuẩn",
+      "chips": [
+        "Bass 40cm",
+        "DSP Reverb",
+        "Ắc quy 14Ah"
+      ],
+      "specs": [
+        {
+          "k": "Bass",
+          "v": "40cm ×1"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×1"
+        },
+        {
+          "k": "Treble",
+          "v": "250 ×1"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "14Ah 12V, sạc tự động"
+        },
+        {
+          "k": "Mạch",
+          "v": "DSP Reverb"
+        },
+        {
+          "k": "Kích thước",
+          "v": "45 × 47 × 79 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "40 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Nắp mica bảo vệ dàn chỉnh",
+        "Micro giảm hú, khóa tần số riêng",
+        "Pin 14Ah, sạc tự động"
+      ],
+      "colors": [
+        "Nâu đỏ",
+        "Xám",
+        "Đen"
+      ]
+    },
+    {
+      "id": "pa-4800",
+      "name": "PA 4800 Reverb",
+      "cat": "don",
+      "badge": "3.000W",
+      "image": "images/pa-4800.webp",
+      "thumb": "images/pa-4800-sm.webp",
+      "featured": false,
+      "price": 10500000,
+      "priceLabel": "Giá bán lẻ",
+      "tagline": "Bass uy lực – Treble sáng tiếng",
+      "chips": [
+        "Bass 40cm",
+        "3.000W",
+        "Ắc quy 20Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "3.000W PM.PO"
+        },
+        {
+          "k": "Bass",
+          "v": "40cm ×1"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×1"
+        },
+        {
+          "k": "Treble",
+          "v": "450 ×1"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "20Ah, sạc tự động"
+        },
+        {
+          "k": "Mạch",
+          "v": "Class D tiết kiệm điện"
+        },
+        {
+          "k": "Kích thước",
+          "v": "57 × 57 × 87 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "55 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Class D tiết kiệm điện",
+        "Micro giảm hú",
+        "Pin 20Ah, sạc tự động"
+      ],
+      "colors": [
+        "Bạc – Xanh",
+        "Vàng đồng",
+        "Đen"
+      ]
+    },
+    {
+      "id": "pa-5700",
+      "name": "PA 5700 Reverb",
+      "cat": "don",
+      "badge": "3 đường tiếng",
+      "image": "images/pa-5700.webp",
+      "thumb": "images/pa-5700-sm.webp",
+      "featured": false,
+      "price": 10500000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Âm thanh của gia đình",
+      "chips": [
+        "Bass 50cm",
+        "3 loa 3 đường",
+        "Ắc quy 20Ah"
+      ],
+      "specs": [
+        {
+          "k": "Bass",
+          "v": "50cm ×1"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×1"
+        },
+        {
+          "k": "Treble",
+          "v": "350 ×1"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "20Ah 12V"
+        },
+        {
+          "k": "Kết nối",
+          "v": "Bluetooth · USB · Optical"
+        },
+        {
+          "k": "Kích thước",
+          "v": "55 × 55 × 90 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "57 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Dàn chỉnh (mặt máy) nằm trên",
+        "Micro giảm hú",
+        "Bluetooth · USB · Optical"
+      ],
+      "colors": [
+        "Đen",
+        "Xám"
+      ]
+    },
+    {
+      "id": "pa-5200r",
+      "name": "PA 5200 Reverb",
+      "cat": "don",
+      "badge": "4.000W",
+      "image": "images/pa-5200r.webp",
+      "thumb": "images/pa-5200r-sm.webp",
+      "featured": false,
+      "price": 10900000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Treble sáng – Bass đánh lực – Tiếng trung chân thực",
+      "chips": [
+        "Bass 50cm",
+        "4.000W",
+        "Ắc quy 20Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "4.000W PM.PO – Class D"
+        },
+        {
+          "k": "Bass",
+          "v": "50cm ×1 (từ 140, coil 51)"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×2"
+        },
+        {
+          "k": "Treble",
+          "v": "350 ×1 + 250 ×1"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "20Ah"
+        },
+        {
+          "k": "Nguồn",
+          "v": "220V · 20Hz – 20kHz"
+        },
+        {
+          "k": "Kích thước",
+          "v": "51 × 53 × 81 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "60 kg"
+        }
+      ],
+      "features": [
+        "3 đường tiếng – 5 loa",
+        "Hiệu ứng vang số Reverb",
+        "Class D tiết kiệm điện",
+        "Ắc quy 20Ah"
+      ],
+      "colors": [
+        "Đen – Xanh dương"
+      ]
+    },
+    {
+      "id": "pa-4600",
+      "name": "PA 4600 Reverb",
+      "cat": "don",
+      "badge": "Class AB",
+      "image": "images/pa-4600.webp",
+      "thumb": "images/pa-4600-sm.webp",
+      "featured": false,
+      "price": 10990000,
+      "priceLabel": "Giá bán lẻ",
+      "tagline": "Công suất lớn – Âm thanh uy lực",
+      "chips": [
+        "Bass 40cm",
+        "3.500W",
+        "Ắc quy 30Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "3.500W PM.PO"
+        },
+        {
+          "k": "Bass",
+          "v": "40cm ×1"
+        },
+        {
+          "k": "Treble",
+          "v": "350 + 250"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "30Ah 12V, sạc tự động"
+        },
+        {
+          "k": "Mạch",
+          "v": "Class AB sò Toshiba"
+        },
+        {
+          "k": "Kết nối",
+          "v": "USB · Bluetooth · Optical · HDMI ARC · AUX"
+        },
+        {
+          "k": "Kích thước",
+          "v": "57 × 57 × 87 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "55 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Class AB sò Toshiba",
+        "Micro UHF chống hú",
+        "Pin 30Ah, sạc tự động"
+      ],
+      "colors": [
+        "Bạc – Xanh",
+        "Nâu đỏ",
+        "Đen"
+      ]
+    },
+    {
+      "id": "pa-5100r",
+      "name": "PA 5100 Reverb",
+      "cat": "don",
+      "badge": "4.000W",
+      "image": "images/pa-5100r.webp",
+      "thumb": "images/pa-5100r-sm.webp",
+      "featured": false,
+      "price": 10990000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Treble sáng – Bass đánh lực – Tiếng trung chân thực",
+      "chips": [
+        "Bass 50cm",
+        "4.000W",
+        "Ắc quy 20Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "4.000W PM.PO – Class D"
+        },
+        {
+          "k": "Bass",
+          "v": "50cm ×1 (từ 140, coil 51)"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×2"
+        },
+        {
+          "k": "Treble",
+          "v": "350 ×1 + 250 ×1"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "20Ah"
+        },
+        {
+          "k": "Nguồn",
+          "v": "220V · 20Hz – 20kHz"
+        },
+        {
+          "k": "Kích thước",
+          "v": "51 × 53 × 81/120 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "60 kg"
+        }
+      ],
+      "features": [
+        "3 đường tiếng – 5 loa",
+        "Hiệu ứng vang số Reverb",
+        "Class D tiết kiệm điện",
+        "Ắc quy 20Ah"
+      ],
+      "colors": [
+        "Đen – Đỏ"
+      ]
+    },
+    {
+      "id": "pa-008r",
+      "name": "PA 008R Reverb",
+      "cat": "doi",
+      "badge": "5.500W",
+      "image": "images/pa-008r.webp",
+      "thumb": "images/pa-008r-sm.webp",
+      "featured": false,
+      "price": 12900000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Nâng giọng – Nhẹ tiếng ca",
+      "chips": [
+        "Bass 40cm ×2",
+        "5.500W",
+        "8 loa 3 đường"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "5.500W PM.PO"
+        },
+        {
+          "k": "Bass",
+          "v": "40cm ×2"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×4 (2 loa bên hông)"
+        },
+        {
+          "k": "Treble",
+          "v": "450 ×2"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "12V"
+        },
+        {
+          "k": "Kích thước",
+          "v": "96 × 47 × 82 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "75 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số – dễ chỉnh, hát hay",
+        "Dàn chỉnh nằm trên",
+        "Micro hợp kim giảm hú",
+        "Đa dạng kết nối – tiện lợi sử dụng"
+      ],
+      "colors": [
+        "Đen – lưới vàng"
+      ]
+    },
+    {
+      "id": "pa-8100",
+      "name": "PA 8100 Reverb",
+      "cat": "doi",
+      "badge": "Gập gọn",
+      "image": "images/pa-8100.webp",
+      "thumb": "images/pa-8100-sm.webp",
+      "featured": false,
+      "price": 13500000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Gập gọn – Âm thanh uy lực",
+      "chips": [
+        "Bass 15in ×2",
+        "Gập gọn",
+        "Tweeter 8cm ×2"
+      ],
+      "specs": [
+        {
+          "k": "Bass",
+          "v": "15 inch ×2"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×2"
+        },
+        {
+          "k": "Treble",
+          "v": "450 + 250 ×2"
+        },
+        {
+          "k": "Tweeter",
+          "v": "8cm ×2"
+        },
+        {
+          "k": "Kích thước",
+          "v": "96 × 47 × 110/82 cm (mở/gập)"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "75 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Thiết kế gập gọn",
+        "Micro giảm hú",
+        "Nâng giọng, hát nhẹ"
+      ],
+      "colors": [
+        "Nâu đỏ",
+        "Xám trắng"
+      ]
+    },
+    {
+      "id": "pa-009-lite",
+      "name": "PA 009 Lite",
+      "cat": "doi",
+      "badge": "5.000W",
+      "image": "images/pa-009-lite.webp",
+      "thumb": "images/pa-009-lite-sm.webp",
+      "featured": false,
+      "price": 15900000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Bass đánh lực – Treble sáng tiếng",
+      "chips": [
+        "Bass 50cm ×2",
+        "5.000W",
+        "Ắc quy 20Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "5.000W PM.PO"
+        },
+        {
+          "k": "Bass",
+          "v": "50cm ×2"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×4"
+        },
+        {
+          "k": "Treble",
+          "v": "350 ×2"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "20Ah, sạc tự động"
+        },
+        {
+          "k": "Kích thước",
+          "v": "108 × 53 × 91 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "80 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Class D tiết kiệm điện",
+        "Micro giảm hú",
+        "Pin 20Ah, sạc tự động"
+      ],
+      "colors": [
+        "Nâu đỏ",
+        "Xám lông chuột",
+        "Đen"
+      ]
+    },
+    {
+      "id": "pa-009r",
+      "name": "PA 009R Reverb",
+      "cat": "doi",
+      "badge": "6.000W",
+      "image": "images/pa-009r.webp",
+      "thumb": "images/pa-009r-sm.webp",
+      "featured": false,
+      "price": 17250000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Thiết kế thời thượng – Hát hay, dễ chỉnh",
+      "chips": [
+        "Bass 50cm ×2",
+        "6.000W",
+        "Ắc quy 40Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "6.000W PM.PO"
+        },
+        {
+          "k": "Bass",
+          "v": "50cm ×2"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×4"
+        },
+        {
+          "k": "Treble",
+          "v": "450 ×2"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "40Ah"
+        },
+        {
+          "k": "Kết nối",
+          "v": "Bluetooth · USB · Optical"
+        },
+        {
+          "k": "Kích thước",
+          "v": "108 × 53 × 89 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "90 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Dàn chỉnh nằm trên",
+        "Micro giảm hú",
+        "Bluetooth · USB · Optical"
+      ],
+      "colors": [
+        "Đen – Vàng",
+        "Xám trắng",
+        "Nâu đỏ"
+      ]
+    },
+    {
+      "id": "pa-9100",
+      "name": "PA 9100 Reverb",
+      "cat": "doi",
+      "badge": "6.000W",
+      "image": "images/pa-9100.webp",
+      "thumb": "images/pa-9100-sm.webp",
+      "featured": true,
+      "price": 17500000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Thiết kế mạnh mẽ – Âm thanh uy lực",
+      "chips": [
+        "Bass 50cm ×2",
+        "6.000W",
+        "Gập gọn"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "6.000W PM.PO"
+        },
+        {
+          "k": "Bass",
+          "v": "50cm ×2"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×4"
+        },
+        {
+          "k": "Treble",
+          "v": "450 ×2 + 350 ×2"
+        },
+        {
+          "k": "Kết nối",
+          "v": "Bluetooth · USB · Optical"
+        },
+        {
+          "k": "Kích thước",
+          "v": "108 × 53 × 89/120 cm (gập/mở)"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "90 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Micro UHF chống hú",
+        "Thiết kế gập gọn",
+        "Bluetooth · USB · Optical"
+      ],
+      "colors": [
+        "Đen – Vàng",
+        "Xám bạc"
+      ]
+    },
+    {
+      "id": "pa-8900",
+      "name": "PA 8900 Reverb",
+      "cat": "tronbo",
+      "badge": "8.000W",
+      "image": "images/pa-8900.webp",
+      "thumb": "images/pa-8900-sm.webp",
+      "featured": false,
+      "price": 23900000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Bass uy lực – Treble sáng tiếng",
+      "chips": [
+        "Bass 40cm ×2",
+        "8.000W",
+        "Main 32 sò"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "8.000W PM.PO"
+        },
+        {
+          "k": "Bass",
+          "v": "40cm ×2"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×2"
+        },
+        {
+          "k": "Treble",
+          "v": "450 ×2"
+        },
+        {
+          "k": "Main",
+          "v": "PA-MX3201T – 32 sò Toshiba"
+        },
+        {
+          "k": "Đi kèm",
+          "v": "Vang cơ lai số UR50, đầu thu + 2 micro chống hú"
+        },
+        {
+          "k": "Nguồn",
+          "v": "Điện 220V"
+        },
+        {
+          "k": "Kích thước",
+          "v": "105 × 57 × 85 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "90 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Main 32 sò Toshiba",
+        "Micro chống hú ×2",
+        "Loa dùng điện 220V"
+      ],
+      "colors": [
+        "Đen"
+      ]
+    },
+    {
+      "id": "pa-9900",
+      "name": "PA 9900 Reverb",
+      "cat": "tronbo",
+      "badge": "10.000W",
+      "image": "images/pa-9900.webp",
+      "thumb": "images/pa-9900-sm.webp",
+      "featured": true,
+      "price": 26000000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Super Power – Bùng nổ mọi bữa tiệc",
+      "chips": [
+        "Bass 50cm ×2",
+        "10.000W",
+        "Main 2000W"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "10.000W Super Power"
+        },
+        {
+          "k": "Bass",
+          "v": "50cm ×2"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×2"
+        },
+        {
+          "k": "Treble",
+          "v": "450 ×2"
+        },
+        {
+          "k": "Main",
+          "v": "PA-MX3201T 2000W – Class AB sò Toshiba"
+        },
+        {
+          "k": "Đi kèm",
+          "v": "Vang UR50 + main công suất"
+        },
+        {
+          "k": "Kích thước",
+          "v": "115 × 70 × 90 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "110 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Class AB sò Toshiba",
+        "Trọn bộ mixer + công suất",
+        "Micro UHF chống hú"
+      ],
+      "colors": [
+        "Đen"
+      ]
+    }
+  ]
+}
