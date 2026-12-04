@@ -118,4 +118,5 @@ collections:
             fields:
               - { name: name, label: Vùng, widget: string }
               - { name: person, label: "Tên đại diện (để trống nếu không có)", widget: string, required: false }
+              - { name: zalo, label: "Link Zalo đại diện (vd: https://zalo.me/0902959542) – có link thì hiện trong form Gửi yêu cầu", widget: string, required: false }
               - { name: phone, label: Số điện thoại, widget: string }
