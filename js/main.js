@@ -10,7 +10,7 @@ let CONFIG = {}, PRODUCTS = [], CATS = {};
 async function loadData() {
   const get = (u) => fetch(u, { cache: "no-cache" }).then((r) => r.json());
   const [site, prod] = await Promise.all([get("data/site.json"), get("data/products.json")]);
-  CONFIG = { ...site, regions: (site.regions || []).map((r) => [r.name, r.phone, r.person || ""]) };
+  CONFIG = { ...site, regions: (site.regions || []).map((r) => [r.name, r.phone, r.person || "", r.zalo || ""]) };
   CATS = Object.fromEntries((prod.categories || []).map((c) => [c.key, c.name]));
   PRODUCTS = (prod.items || []).map((p, i) => ({
     ...p,
@@ -28,8 +28,9 @@ const vnd = (n) => n.toLocaleString("vi-VN") + "₫";
 const tel = (n) => "tel:" + n.replace(/[^\d+]/g, "");
 const telHref = () => tel(CONFIG.phone);
 // Hotline theo vùng; có tên đại diện thì hiện "Vùng: số (Đại diện: Tên)"
-const regionList = () => CONFIG.regions.map(([r, n, who]) =>
-  `<li>${r}: <a href="${tel(n)}">${n}</a>${who ? ` <span class="rep">(Đại diện: <b>${who}</b>)</span>` : ""}</li>`).join("");
+const regionList = () => CONFIG.regions.map(([r, n, who, z]) =>
+  `<li>${r}: <a href="${tel(n)}">${n}</a>${who ? ` <span class="rep">(Đại diện: <b>${who}</b>)</span>` : ""}` +
+  `${z ? ` <a class="rep-zalo" href="${z}" target="_blank" rel="noopener">Zalo</a>` : ""}</li>`).join("");
 const ICON = {
   menu: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>',
   phone: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>',
@@ -265,15 +266,23 @@ document.addEventListener("DOMContentLoaded", async () => {
   if (form) {
     const sel = form.querySelector("select[name=product]");
     sel.innerHTML += PRODUCTS.map((p) => `<option>Loa ${p.name}</option>`).join("");
+    // Chọn miền → gửi tới Zalo của đại diện miền đó (vùng nào có link Zalo trong data/site.json)
+    const regSel = form.querySelector("select[name=region]");
+    const zaloRegions = CONFIG.regions.filter((r) => r[3]);
+    if (regSel) regSel.innerHTML = zaloRegions
+      .map(([name, , who], i) => `<option value="${i}">${name}${who ? ` – ${who}` : ""}</option>`).join("");
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       const d = new FormData(form);
-      const msg = `Xin chào ${CONFIG.brand}, tôi là ${d.get("name")} (${d.get("phone")}). Quan tâm: ${d.get("product") || "tư vấn chung"}. ${d.get("message")}`;
+      const reg = zaloRegions[d.get("region")];
+      const to = reg ? reg[3] : CONFIG.zalo;
+      const hi = reg && reg[2] ? `Xin chào ${reg[2]} (${CONFIG.brand})` : `Xin chào ${CONFIG.brand}`;
+      const msg = `${hi}, tôi là ${d.get("name")} (${d.get("phone")}). Quan tâm: ${d.get("product") || "tư vấn chung"}. ${d.get("message")}`;
       navigator.clipboard?.writeText(msg).catch(() => {});
       const note = form.querySelector(".form-note");
-      note.textContent = "Đã sao chép tin nhắn! Đang mở Zalo – bạn chỉ cần dán (Ctrl+V) và gửi.";
+      note.textContent = `Đã sao chép tin nhắn! Đang mở Zalo${reg && reg[2] ? " của " + reg[2] : ""} – bạn chỉ cần dán (Ctrl+V) và gửi.`;
       note.classList.add("show");
-      window.open(CONFIG.zalo, "_blank", "noopener");
+      window.open(to, "_blank", "noopener");
       form.reset();
     });
   }
