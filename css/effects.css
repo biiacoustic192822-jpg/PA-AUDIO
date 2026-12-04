@@ -474,3 +474,7 @@ body.leaving main { opacity: 0; transform: translateY(10px); transition: opacity
   .rotator > b { transition: none; }
   .loader { display: none; }
 }
+
+/* Nút Zalo nhỏ cạnh đại diện vùng */
+.rep-zalo{display:inline-block;margin-left:6px;padding:1px 9px;border-radius:99px;background:var(--zalo);color:#fff!important;font-size:12px;font-weight:700;line-height:1.6;vertical-align:1px}
+.rep-zalo:hover{filter:brightness(1.12)}
