@@ -1,0 +1,121 @@
+# =========================================================
+# Cấu hình trang quản trị /admin/ (Sveltia CMS)
+# BẮT BUỘC SỬA dòng "repo" bên dưới thành <tên-tài-khoản-GitHub>/<tên-kho>
+# =========================================================
+backend:
+  name: github
+  repo: biiacoustic192822-jpg/PA-AUDIO
+  branch: main
+  commit_messages:
+    update: "Cập nhật {{collection}} “{{slug}}”"
+    uploadMedia: "Tải ảnh {{path}}"
+    deleteMedia: "Xóa ảnh {{path}}"
+
+# Ảnh tải lên được lưu vào thư mục images/
+media_folder: images
+public_folder: /images
+
+# Tự nén ảnh khi tải lên: đổi sang WebP, tối đa 1200 x 2000 px (web nhẹ)
+media_libraries:
+  default:
+    config:
+      max_file_size: 15000000
+      transformations:
+        raster_image:
+          format: webp
+          quality: 80
+          width: 1200
+          height: 2000
+
+collections:
+  - name: du-lieu
+    label: Nội dung website
+    editor:
+      preview: false
+    files:
+      # ---------- SẢN PHẨM ----------
+      - name: products
+        label: Sản phẩm
+        file: data/products.json
+        format: json
+        fields:
+          - name: items
+            label: Danh sách sản phẩm
+            label_singular: sản phẩm
+            widget: list
+            summary: "{{fields.name}} – {{fields.price}}đ"
+            fields:
+              - { name: name, label: "Tên mẫu (vd: PA 808)", widget: string }
+              - { name: id, label: "Mã (chữ thường, không dấu, không trùng – vd: pa-808)", widget: string, pattern: ["^[a-z0-9-]+$", "Chỉ dùng chữ thường không dấu, số và dấu -"] }
+              - name: cat
+                label: Nhóm
+                widget: select
+                options:
+                  - { label: "Loa du lịch – xách tay", value: xachtay }
+                  - { label: "Loa kéo bass đơn", value: don }
+                  - { label: "Loa kéo bass đôi", value: doi }
+                  - { label: "Trọn bộ dàn chỉnh", value: tronbo }
+              - { name: image, label: "Ảnh / poster sản phẩm", widget: image }
+              - { name: thumb, label: "Ảnh nhỏ cho thẻ (không bắt buộc – để trống sẽ dùng ảnh trên)", widget: image, required: false }
+              - { name: price, label: "Giá (đồng, chỉ số – 0 = hiện “Liên hệ”)", widget: number, value_type: int, min: 0, default: 0 }
+              - { name: priceLabel, label: "Nhãn giá (vd: Giá niêm yết)", widget: string, required: false, default: "Giá niêm yết" }
+              - { name: badge, label: "Nhãn góc ảnh (vd: 5.000W)", widget: string, required: false }
+              - { name: featured, label: "Nổi bật (hiện ở trang chủ, tối đa 3 mẫu)", widget: boolean, default: false }
+              - { name: tagline, label: "Câu giới thiệu ngắn", widget: string }
+              - name: chips
+                label: "3 thông số ngắn trên thẻ"
+                label_singular: thông số
+                widget: list
+                field: { name: chip, label: Thông số, widget: string }
+              - name: features
+                label: Tính năng nổi bật
+                label_singular: tính năng
+                widget: list
+                field: { name: feature, label: Tính năng, widget: string }
+              - name: specs
+                label: Bảng thông số kỹ thuật
+                label_singular: dòng
+                widget: list
+                summary: "{{fields.k}}: {{fields.v}}"
+                fields:
+                  - { name: k, label: "Tên (vd: Công suất)", widget: string }
+                  - { name: v, label: "Giá trị (vd: 5.000W PM.PO)", widget: string }
+              - name: colors
+                label: Màu
+                label_singular: màu
+                widget: list
+                required: false
+                field: { name: color, label: Màu, widget: string }
+          - name: categories
+            label: Tên nhóm sản phẩm (hiện trên bộ lọc)
+            widget: list
+            allow_add: false
+            allow_remove: false
+            summary: "{{fields.name}}"
+            fields:
+              - { name: key, label: "Mã nhóm (không sửa)", widget: hidden }
+              - { name: name, label: Tên hiển thị, widget: string }
+
+      # ---------- THÔNG TIN CỬA HÀNG ----------
+      - name: site
+        label: Thông tin cửa hàng
+        file: data/site.json
+        format: json
+        fields:
+          - { name: brand, label: Tên thương hiệu, widget: string }
+          - { name: company, label: Tên công ty, widget: string }
+          - { name: slogan, label: Khẩu hiệu, widget: string }
+          - { name: phone, label: Hotline, widget: string }
+          - { name: zalo, label: "Link Zalo (vd: https://zalo.me/0909015301)", widget: string }
+          - { name: email, label: Email, widget: string }
+          - { name: address, label: Địa chỉ, widget: string }
+          - { name: website, label: "Tên miền (không có https://)", widget: string }
+          - name: regions
+            label: Hotline theo vùng
+            label_singular: vùng
+            widget: list
+            summary: "{{fields.name}} – {{fields.person}}: {{fields.phone}}"
+            fields:
+              - { name: name, label: Vùng, widget: string }
+              - { name: person, label: "Tên đại diện (để trống nếu không có)", widget: string, required: false }
+              - { name: phone, label: Số điện thoại, widget: string }
