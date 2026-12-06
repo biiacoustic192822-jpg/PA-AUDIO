@@ -478,3 +478,9 @@ body.leaving main { opacity: 0; transform: translateY(10px); transition: opacity
 /* Nút Zalo nhỏ cạnh đại diện vùng */
 .rep-zalo{display:inline-block;margin-left:6px;padding:1px 9px;border-radius:99px;background:var(--zalo);color:#fff!important;font-size:12px;font-weight:700;line-height:1.6;vertical-align:1px}
 .rep-zalo:hover{filter:brightness(1.12)}
+
+/* Nút gọi đại diện vùng trong khung báo giá sỉ */
+.rep-calls{margin-top:14px}
+.rep-call{flex-direction:column;gap:2px;line-height:1.2}
+.rep-call small{font-size:12px;font-weight:600;opacity:.85}
+
