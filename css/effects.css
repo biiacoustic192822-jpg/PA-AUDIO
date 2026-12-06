@@ -484,3 +484,8 @@ body.leaving main { opacity: 0; transform: translateY(10px); transition: opacity
 .rep-call{flex-direction:column;gap:2px;line-height:1.2}
 .rep-call small{font-size:12px;font-weight:600;opacity:.85}
 
+
+/* Logo P.A thật */
+.logo-img{height:38px;width:auto;display:block;filter:drop-shadow(0 2px 8px rgba(255,230,0,.25))}
+@media (max-width:900px){.logo-img{height:32px}}
+
