@@ -52,7 +52,7 @@ function renderLayout() {
     header.innerHTML = `
       <div class="container">
         <a href="index.html" class="logo">
-          <span class="logo-mark">PA</span>
+          <img class="logo-img" src="images/logo-pa.webp" width="76" height="38" alt="Logo P.A Phương Anh">
           <span>${CONFIG.brand}<small>${CONFIG.slogan}</small></span>
         </a>
         <nav class="nav" id="nav">
@@ -96,7 +96,7 @@ function renderLayout() {
       <div class="container">
         <div class="footer-grid">
           <div>
-            <a href="index.html" class="logo" style="margin-bottom:14px"><span class="logo-mark">PA</span><span>${CONFIG.brand}</span></a>
+            <a href="index.html" class="logo" style="margin-bottom:14px"><img class="logo-img" src="images/logo-pa.webp" width="76" height="38" alt="Logo P.A Phương Anh"><span>${CONFIG.brand}</span></a>
             <p>${CONFIG.company} – loa kéo karaoke sản xuất tại Việt Nam. Hàng chính hãng, bảo hành đến 24 tháng, miễn phí giao hàng nội thành.</p>
             <p style="margin-top:10px"><a href="https://${CONFIG.website}" target="_blank" rel="noopener">${CONFIG.website}</a></p>
           </div>
