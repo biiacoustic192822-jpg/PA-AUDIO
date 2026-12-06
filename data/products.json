@@ -1149,6 +1149,127 @@
       "colors": [
         "Đen"
       ]
+    },
+    {
+      "id": "pa-905r",
+      "name": "PA 905 Reverb",
+      "cat": "xachtay",
+      "badge": "1.500W",
+      "image": "images/pa-905r.webp",
+      "thumb": "images/pa-905r-sm.webp",
+      "featured": false,
+      "price": 7990000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Bass đôi 10 inch – Âm trầm chắc tiếng, bass đánh uy lực",
+      "chips": [
+        "Bass 25cm ×2",
+        "1.500W",
+        "Ắc quy 14Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "1.500W PM.PO – Class D"
+        },
+        {
+          "k": "Bass",
+          "v": "25cm ×2 (10 inch)"
+        },
+        {
+          "k": "Treble",
+          "v": "350"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "12V – 14Ah, sạc tự động"
+        },
+        {
+          "k": "Kết nối",
+          "v": "Bluetooth 5.2 · HDMI ARC · Optical · USB · AUX 3.5mm"
+        },
+        {
+          "k": "Kích thước",
+          "v": "58 × 33 × 34 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "20 kg"
+        }
+      ],
+      "features": [
+        "Reverb DSP – vang số dễ chỉnh, hát hay",
+        "Nâng giọng – hát nhẹ, giọng sáng, micro giảm hú",
+        "Lưới thép bền bỉ, thiết kế độc quyền",
+        "Karaoke – nghe nhạc – du lịch – gia đình"
+      ],
+      "colors": [
+        "Đen",
+        "Vàng – Đỏ"
+      ]
+    },
+    {
+      "id": "pa-2500r",
+      "name": "PA 2500 Reverb",
+      "cat": "doi",
+      "badge": "3.000W",
+      "image": "images/pa-2500r.webp",
+      "thumb": "images/pa-2500r-sm.webp",
+      "featured": false,
+      "price": 9990000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Loa kéo karaoke cao cấp – Bass đôi 10 inch",
+      "chips": [
+        "Bass 25cm ×2",
+        "3.000W",
+        "Ắc quy 20Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "3.000W PM.PO"
+        },
+        {
+          "k": "Bass",
+          "v": "25cm ×2 (10 inch)"
+        },
+        {
+          "k": "Treble",
+          "v": "350 + 250"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "12V – 20Ah"
+        },
+        {
+          "k": "Nguồn",
+          "v": "Điện 220V – 50Hz"
+        },
+        {
+          "k": "Kết nối",
+          "v": "Bluetooth 5.2 · HDMI ARC · Optical · USB · AUX 3.5mm"
+        },
+        {
+          "k": "Đi kèm",
+          "v": "2 micro UHF"
+        },
+        {
+          "k": "Kích thước",
+          "v": "65 × 45 × 53 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "37 kg"
+        }
+      ],
+      "features": [
+        "Reverb DSP – vang số dễ chỉnh, hát hay",
+        "Nâng giọng – hát nhẹ, giọng sáng, micro giảm hú",
+        "Bánh xe kéo, lưới thép bền bỉ",
+        "Tặng kèm 2 micro UHF"
+      ],
+      "colors": [
+        "Đen"
+      ]
     }
   ]
 }
