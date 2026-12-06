@@ -135,6 +135,11 @@ function renderLayout() {
   // Điền thông tin vào các phần tử có data-cfg="phone|email|address"
   document.querySelectorAll("[data-cfg]").forEach((el) => (el.textContent = CONFIG[el.dataset.cfg]));
   document.querySelectorAll("[data-regions]").forEach((el) => (el.innerHTML = regionList()));
+  // Nút gọi đại diện vùng (vùng có tên đại diện) – dùng ở khung báo giá sỉ
+  document.querySelectorAll("[data-rep-calls]").forEach((el) => (el.innerHTML = CONFIG.regions
+    .filter((r) => r[2])
+    .map(([r, n, who]) => `<a href="${tel(n)}" class="btn btn-outline rep-call"><small>${r.replace(/^.*&\s*/, "")} – ${who}</small>${n}</a>`)
+    .join("")));
   document.querySelectorAll("[data-href]").forEach((el) => {
     const k = el.dataset.href;
     el.href = k === "phone" ? telHref() : k === "email" ? "mailto:" + CONFIG.email : CONFIG[k];
