@@ -97,7 +97,7 @@ function renderLayout() {
         <div class="footer-grid">
           <div>
             <a href="index.html" class="logo" style="margin-bottom:14px"><img class="logo-img" src="images/logo-pa.webp" width="76" height="38" alt="Logo P.A Phương Anh"><span>${CONFIG.brand}</span></a>
-            <p>${CONFIG.company} – loa kéo karaoke sản xuất tại Việt Nam. Hàng chính hãng, bảo hành đến 24 tháng, miễn phí giao hàng nội thành.</p>
+            <p>${CONFIG.company} – loa kéo karaoke sản xuất tại Việt Nam. Hàng chính hãng, bảo hành 12 tháng, miễn phí giao hàng nội thành.</p>
             <p style="margin-top:10px"><a href="https://${CONFIG.website}" target="_blank" rel="noopener">${CONFIG.website}</a></p>
           </div>
           <div>
