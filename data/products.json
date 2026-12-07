@@ -748,13 +748,13 @@
       "image": "images/pa-008r.webp",
       "thumb": "images/pa-008r-sm.webp",
       "featured": false,
-      "price": 12900000,
+      "price": 13250000,
       "priceLabel": "Giá niêm yết",
       "tagline": "Nâng giọng – Nhẹ tiếng ca",
       "chips": [
         "Bass 40cm ×2",
         "5.500W",
-        "8 loa 3 đường"
+        "Ắc quy 20Ah"
       ],
       "specs": [
         {
@@ -767,7 +767,7 @@
         },
         {
           "k": "Mid",
-          "v": "16cm ×4 (2 loa bên hông)"
+          "v": "16cm ×4 (có mid bên hông)"
         },
         {
           "k": "Treble",
@@ -775,7 +775,7 @@
         },
         {
           "k": "Ắc quy",
-          "v": "12V"
+          "v": "12V – 20Ah"
         },
         {
           "k": "Kích thước",
@@ -787,13 +787,14 @@
         }
       ],
       "features": [
-        "Hiệu ứng vang số – dễ chỉnh, hát hay",
-        "Dàn chỉnh nằm trên",
-        "Micro hợp kim giảm hú",
-        "Đa dạng kết nối – tiện lợi sử dụng"
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Nâng giọng, hát nhẹ",
+        "Micro giảm hú",
+        "Dàn chỉnh nằm trên"
       ],
       "colors": [
-        "Đen – lưới vàng"
+        "Lưới vàng",
+        "Lưới xám"
       ]
     },
     {
@@ -1266,6 +1267,66 @@
         "Nâng giọng – hát nhẹ, giọng sáng, micro giảm hú",
         "Bánh xe kéo, lưới thép bền bỉ",
         "Tặng kèm 2 micro UHF"
+      ],
+      "colors": [
+        "Đen"
+      ]
+    },
+    {
+      "id": "pa-8800",
+      "name": "PA 8800 Reverb",
+      "cat": "tronbo",
+      "badge": "24 sò Toshiba",
+      "image": "images/pa-8800.webp",
+      "thumb": "images/pa-8800-sm.webp",
+      "featured": false,
+      "price": 19500000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Bass uy lực – Treble sáng tiếng",
+      "chips": [
+        "Bass 40cm ×2",
+        "Main 24 sò",
+        "Biến áp 25A"
+      ],
+      "specs": [
+        {
+          "k": "Bass",
+          "v": "40cm ×2"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×2"
+        },
+        {
+          "k": "Treble",
+          "v": "450 ×2"
+        },
+        {
+          "k": "Main",
+          "v": "PA-MX3201T – 24 sò Toshiba"
+        },
+        {
+          "k": "Biến áp",
+          "v": "25A"
+        },
+        {
+          "k": "Đi kèm",
+          "v": "Vang cơ lai số UR50, đầu thu + 2 micro chống hú"
+        },
+        {
+          "k": "Nguồn",
+          "v": "Điện lưới 220V"
+        },
+        {
+          "k": "Kích thước",
+          "v": "105 × 57 × 85 cm"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Main 24 sò Toshiba, biến áp 25A",
+        "Micro chống hú ×2",
+        "Dùng điện lưới 220V"
       ],
       "colors": [
         "Đen"
