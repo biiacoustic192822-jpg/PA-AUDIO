@@ -566,9 +566,9 @@
       "image": "images/pa-5200r.webp",
       "thumb": "images/pa-5200r-sm.webp",
       "featured": false,
-      "price": 10900000,
+      "price": 11500000,
       "priceLabel": "Giá niêm yết",
-      "tagline": "Treble sáng – Bass đánh lực – Tiếng trung chân thực",
+      "tagline": "Treble sáng – Bass đánh lực – Trung chân thực",
       "chips": [
         "Bass 50cm",
         "4.000W",
@@ -609,13 +609,15 @@
         }
       ],
       "features": [
-        "3 đường tiếng – 5 loa",
-        "Hiệu ứng vang số Reverb",
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
         "Class D tiết kiệm điện",
-        "Ắc quy 20Ah"
+        "Micro giảm hú",
+        "Pin 20Ah, sạc tự động"
       ],
       "colors": [
-        "Đen – Xanh dương"
+        "Đen – Đỏ",
+        "Vàng – Đỏ",
+        "Bạc – Đỏ"
       ]
     },
     {
@@ -688,9 +690,9 @@
       "image": "images/pa-5100r.webp",
       "thumb": "images/pa-5100r-sm.webp",
       "featured": false,
-      "price": 10990000,
+      "price": 11750000,
       "priceLabel": "Giá niêm yết",
-      "tagline": "Treble sáng – Bass đánh lực – Tiếng trung chân thực",
+      "tagline": "Treble sáng – Bass đánh lực – Trung chân thực",
       "chips": [
         "Bass 50cm",
         "4.000W",
@@ -731,13 +733,15 @@
         }
       ],
       "features": [
-        "3 đường tiếng – 5 loa",
-        "Hiệu ứng vang số Reverb",
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
         "Class D tiết kiệm điện",
-        "Ắc quy 20Ah"
+        "Micro giảm hú",
+        "Pin 20Ah, sạc tự động"
       ],
       "colors": [
-        "Đen – Đỏ"
+        "Đen – Đỏ",
+        "Vàng đồng – Đỏ",
+        "Bạc – Đỏ"
       ]
     },
     {
@@ -1330,6 +1334,68 @@
       ],
       "colors": [
         "Đen"
+      ]
+    },
+    {
+      "id": "pa-5800r",
+      "name": "PA 5800 Reverb",
+      "cat": "don",
+      "badge": "4.000W",
+      "image": "images/pa-5800r.webp",
+      "thumb": "images/pa-5800r-sm.webp",
+      "featured": false,
+      "price": 11250000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Bass 5 tấc – Uy lực bùng nổ",
+      "chips": [
+        "Bass 50cm",
+        "4.000W",
+        "Ắc quy 20Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "4.000W PM.PO"
+        },
+        {
+          "k": "Bass",
+          "v": "50cm ×1"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×1"
+        },
+        {
+          "k": "Treble",
+          "v": "450 ×1"
+        },
+        {
+          "k": "Tweeter",
+          "v": "×1"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "20Ah, sạc tự động"
+        },
+        {
+          "k": "Kích thước",
+          "v": "55 × 57 × 92 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "60 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Nắp mica bảo vệ dàn chỉnh",
+        "Micro giảm hú",
+        "Pin 20Ah, sạc tự động"
+      ],
+      "colors": [
+        "Đen – Vàng – Đỏ",
+        "Vàng đồng – Đỏ",
+        "Xám – Xanh"
       ]
     }
   ]
