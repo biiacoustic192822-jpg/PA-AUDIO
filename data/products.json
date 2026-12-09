@@ -86,7 +86,7 @@
       "chips": [
         "Bass 16cm ×2",
         "800W",
-        "Pin 9Ah"
+        "Pin 3.600mAh"
       ],
       "specs": [
         {
@@ -107,7 +107,7 @@
         },
         {
           "k": "Pin",
-          "v": "9Ah, sạc tự động"
+          "v": "3.600mAh LiFePO4 – 12.6V"
         },
         {
           "k": "Kết nối",
