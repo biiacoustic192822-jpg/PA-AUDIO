@@ -144,13 +144,13 @@
       "image": "images/pa-808.webp",
       "thumb": "images/pa-808-sm.webp",
       "featured": false,
-      "price": 6890000,
+      "price": 7800000,
       "priceLabel": "Giá niêm yết từ",
       "tagline": "Mang âm nhạc đi muôn nơi – chỉ cần bạn thích",
       "chips": [
         "Bass 20cm ×2",
         "1.500W",
-        "3 đường tiếng"
+        "2 phiên bản"
       ],
       "specs": [
         {
@@ -162,20 +162,24 @@
           "v": "20cm ×2 (coil 35, từ 120)"
         },
         {
-          "k": "Mid",
-          "v": "8cm ×4 hoặc 16cm ×2"
-        },
-        {
           "k": "Treble",
           "v": "Titan ×1 + còi 250 ×1"
         },
         {
-          "k": "Kết nối",
-          "v": "Bluetooth 5.1 · USB · Optical · HDMI ARC · AUX"
+          "k": "Phiên bản 808D",
+          "v": "6 loa – Midranger 16cm ×2 tiếng ca dày – 7.990.000đ"
         },
         {
-          "k": "Phiên bản",
-          "v": "Sơn chống trầy 6.890.000đ · Bọc da 6.990.000đ · Bọc da + 2 trung 16cm 6.990.000đ"
+          "k": "Phiên bản 808G",
+          "v": "8 loa – Tweeter ×4 âm thanh vòm – 7.800.000đ"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "14Ah, sạc tự động"
+        },
+        {
+          "k": "Kết nối",
+          "v": "Bluetooth 5.2 · USB · AUX · Optical · HDMI ARC"
         },
         {
           "k": "Kích thước",
@@ -187,14 +191,14 @@
         }
       ],
       "features": [
-        "Reverb DSP – Echo độc lập, dễ chỉnh dễ hát",
-        "Mặt chỉnh nằm trên",
-        "Micro UHF chống hú, khóa tần số độc lập",
-        "Sạc tự động (Auto charge)"
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Dàn chỉnh nằm trên",
+        "Micro UHF chống hú",
+        "Pin 14Ah, sạc tự động"
       ],
       "colors": [
-        "Sơn chống trầy nâu đen",
-        "Bọc da vân gỗ"
+        "808D – vân gỗ lưới vàng",
+        "808G – đen lưới xám"
       ]
     },
     {
@@ -1396,6 +1400,67 @@
         "Đen – Vàng – Đỏ",
         "Vàng đồng – Đỏ",
         "Xám – Xanh"
+      ]
+    },
+    {
+      "id": "pa-3100r",
+      "name": "PA 3100R",
+      "cat": "xachtay",
+      "badge": "600W",
+      "image": "images/pa-3100r.webp",
+      "thumb": "images/pa-3100r-sm.webp",
+      "featured": false,
+      "price": 4500000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Loa karaoke gọn nhẹ – Âm thanh trầm ấm – Micro nhẹ ca",
+      "chips": [
+        "Bass 30cm",
+        "600W",
+        "Ắc quy 7Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "600W PMPO"
+        },
+        {
+          "k": "Bass",
+          "v": "30cm ×1 (bass 3 tấc)"
+        },
+        {
+          "k": "Treble",
+          "v": "Còi 250 ×1"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "12V – 7Ah, sạc tự động"
+        },
+        {
+          "k": "Kết nối",
+          "v": "Bluetooth 5.2"
+        },
+        {
+          "k": "Khuyến mãi",
+          "v": "Mua loa tặng micro"
+        },
+        {
+          "k": "Kích thước",
+          "v": "35 × 28 × 59 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "17 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Micro giảm hú",
+        "Dàn chỉnh nằm trên",
+        "Lưới hợp kim, sơn chống trầy"
+      ],
+      "colors": [
+        "Xám – lưới bạc",
+        "Đen – lưới đồng"
       ]
     }
   ]
