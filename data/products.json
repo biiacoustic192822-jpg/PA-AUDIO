@@ -86,7 +86,7 @@
       "chips": [
         "Bass 16cm ×2",
         "800W",
-        "Ắc quy 9Ah"
+        "Pin 9Ah"
       ],
       "specs": [
         {
@@ -106,7 +106,7 @@
           "v": "Reverb DSP – hiệu ứng vang số"
         },
         {
-          "k": "Ắc quy",
+          "k": "Pin",
           "v": "9Ah, sạc tự động"
         },
         {
@@ -194,7 +194,7 @@
         "Hiệu ứng vang số, dễ chỉnh hát hay",
         "Dàn chỉnh nằm trên",
         "Micro UHF chống hú",
-        "Pin 14Ah, sạc tự động"
+        "Ắc quy 14Ah, sạc tự động"
       ],
       "colors": [
         "808D – vân gỗ lưới vàng",
@@ -215,7 +215,7 @@
       "chips": [
         "Bass 40cm",
         "1.300W",
-        "Pin 14Ah"
+        "Ắc quy 14Ah"
       ],
       "specs": [
         {
@@ -235,7 +235,7 @@
           "v": "250 ×1"
         },
         {
-          "k": "Pin",
+          "k": "Ắc quy",
           "v": "14Ah 12V, sạc tự động"
         },
         {
@@ -255,7 +255,7 @@
         "Hiệu ứng vang số, dễ chỉnh hát hay",
         "Micro giảm hú",
         "Bluetooth · USB · Optical",
-        "Pin 14Ah, sạc tự động"
+        "Ắc quy 14Ah, sạc tự động"
       ],
       "colors": [
         "Vàng – Đỏ",
@@ -337,7 +337,7 @@
       "chips": [
         "Bass 40cm",
         "1.500W",
-        "Pin 14Ah"
+        "Ắc quy 14Ah"
       ],
       "specs": [
         {
@@ -357,7 +357,7 @@
           "v": "250 ×1"
         },
         {
-          "k": "Pin",
+          "k": "Ắc quy",
           "v": "14Ah 12V, sạc tự động"
         },
         {
@@ -377,7 +377,7 @@
         "Hiệu ứng vang số, dễ chỉnh hát hay",
         "Micro giảm hú",
         "Bluetooth · USB · Optical",
-        "Pin 14Ah, sạc tự động"
+        "Ắc quy 14Ah, sạc tự động"
       ],
       "colors": [
         "Bạc – Đỏ",
@@ -434,7 +434,7 @@
         "Hiệu ứng vang số, dễ chỉnh hát hay",
         "Nắp mica bảo vệ dàn chỉnh",
         "Micro giảm hú, khóa tần số riêng",
-        "Pin 14Ah, sạc tự động"
+        "Ắc quy 14Ah, sạc tự động"
       ],
       "colors": [
         "Nâu đỏ",
@@ -496,7 +496,7 @@
         "Hiệu ứng vang số, dễ chỉnh hát hay",
         "Class D tiết kiệm điện",
         "Micro giảm hú",
-        "Pin 20Ah, sạc tự động"
+        "Ắc quy 20Ah, sạc tự động"
       ],
       "colors": [
         "Bạc – Xanh",
@@ -615,7 +615,7 @@
         "Hiệu ứng vang số, dễ chỉnh hát hay",
         "Class D tiết kiệm điện",
         "Micro giảm hú",
-        "Pin 20Ah, sạc tự động"
+        "Ắc quy 20Ah, sạc tự động"
       ],
       "colors": [
         "Đen – Đỏ",
@@ -677,7 +677,7 @@
         "Hiệu ứng vang số, dễ chỉnh hát hay",
         "Class AB sò Toshiba",
         "Micro UHF chống hú",
-        "Pin 30Ah, sạc tự động"
+        "Ắc quy 30Ah, sạc tự động"
       ],
       "colors": [
         "Bạc – Xanh",
@@ -739,7 +739,7 @@
         "Hiệu ứng vang số, dễ chỉnh hát hay",
         "Class D tiết kiệm điện",
         "Micro giảm hú",
-        "Pin 20Ah, sạc tự động"
+        "Ắc quy 20Ah, sạc tự động"
       ],
       "colors": [
         "Đen – Đỏ",
@@ -907,7 +907,7 @@
         "Hiệu ứng vang số, dễ chỉnh hát hay",
         "Class D tiết kiệm điện",
         "Micro giảm hú",
-        "Pin 20Ah, sạc tự động"
+        "Ắc quy 20Ah, sạc tự động"
       ],
       "colors": [
         "Nâu đỏ",
@@ -1393,7 +1393,7 @@
         "Hiệu ứng vang số, dễ chỉnh hát hay",
         "Nắp mica bảo vệ dàn chỉnh",
         "Micro giảm hú",
-        "Pin 20Ah, sạc tự động"
+        "Ắc quy 20Ah, sạc tự động"
       ],
       "colors": [
         "Đen – Vàng – Đỏ",
@@ -1415,7 +1415,7 @@
       "chips": [
         "Bass 30cm",
         "600W",
-        "Ắc quy 7Ah"
+        "Pin 7Ah"
       ],
       "specs": [
         {
@@ -1431,7 +1431,7 @@
           "v": "Còi 250 ×1"
         },
         {
-          "k": "Ắc quy",
+          "k": "Pin",
           "v": "12V – 7Ah, sạc tự động"
         },
         {
