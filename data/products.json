@@ -1415,7 +1415,7 @@
       "chips": [
         "Bass 30cm",
         "600W",
-        "Pin 7Ah"
+        "Pin 3.600mAh"
       ],
       "specs": [
         {
@@ -1432,7 +1432,7 @@
         },
         {
           "k": "Pin",
-          "v": "12V – 7Ah, sạc tự động"
+          "v": "3.600mAh LiFePO4 – 12.6V"
         },
         {
           "k": "Kết nối",
