@@ -297,7 +297,7 @@
         },
         {
           "k": "Pin",
-          "v": "12.8V – 6.000mAh LiFePO4 hoặc 3.600mAh Lithium"
+          "v": "12.8V – 6.000mAh LiFePO4 bền bỉ"
         },
         {
           "k": "Kết nối",
@@ -313,15 +313,14 @@
         }
       ],
       "features": [
-        "Reverb DSP – vang số, nâng giọng hát",
+        "Reverb DSP – vang số, nâng giọng hát chuyên nghiệp",
         "Micro UHF chống hú, khóa tần số độc lập",
-        "Dàn chỉnh nằm trên",
+        "Bọc da cao cấp",
         "Karaoke – nghe nhạc – du lịch – trang trí"
       ],
       "colors": [
-        "Vàng",
-        "Đen",
-        "Xám"
+        "Xám",
+        "Vàng"
       ]
     },
     {
@@ -1461,6 +1460,63 @@
       "colors": [
         "Xám – lưới bạc",
         "Đen – lưới đồng"
+      ]
+    },
+    {
+      "id": "pa-806",
+      "name": "PA 806 Reverb",
+      "cat": "xachtay",
+      "badge": "Bọc da",
+      "image": "images/pa-806.webp",
+      "thumb": "images/pa-806-sm.webp",
+      "featured": false,
+      "price": 5990000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Bọc da cao cấp – Thiết kế tinh tế",
+      "chips": [
+        "800W",
+        "3 loa 3 đường tiếng",
+        "Pin LiFePO4"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "800W PM.PO – Class D"
+        },
+        {
+          "k": "Hệ loa",
+          "v": "3 loa 3 đường tiếng"
+        },
+        {
+          "k": "Pin",
+          "v": "12.8V – 6.000mAh LiFePO4 bền bỉ"
+        },
+        {
+          "k": "Kết nối",
+          "v": "Bluetooth 5.2 · HDMI ARC · Optical · USB · AUX 3.5mm"
+        },
+        {
+          "k": "Đi kèm",
+          "v": "2 micro UHF"
+        },
+        {
+          "k": "Kích thước",
+          "v": "53 × 30 × 30 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "15 kg"
+        }
+      ],
+      "features": [
+        "Reverb DSP – vang số, nâng giọng hát chuyên nghiệp",
+        "Micro UHF chống hú, khóa tần số độc lập",
+        "Bọc da cao cấp",
+        "Karaoke – nghe nhạc – du lịch – trang trí"
+      ],
+      "colors": [
+        "Vàng",
+        "Đen"
       ]
     }
   ]
