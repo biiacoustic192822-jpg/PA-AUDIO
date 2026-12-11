@@ -748,6 +748,68 @@
       ]
     },
     {
+      "id": "pa-007r-lite",
+      "name": "PA 007R Lite",
+      "cat": "doi",
+      "badge": "2.500W",
+      "image": "images/pa-007r-lite.webp",
+      "thumb": "images/pa-007r-lite-sm.webp",
+      "featured": false,
+      "price": 11990000,
+      "priceLabel": "Giá bán lẻ",
+      "tagline": "Trải nghiệm đỉnh cao – Chất âm sắc sảo",
+      "chips": [
+        "Bass 40cm ×2",
+        "2.500W",
+        "Ắc quy 20Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "2.500W PM.PO – Class D"
+        },
+        {
+          "k": "Bass",
+          "v": "40cm ×2"
+        },
+        {
+          "k": "Mid",
+          "v": "16cm ×4"
+        },
+        {
+          "k": "Treble",
+          "v": "250 ×2"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "20Ah, sạc tự động"
+        },
+        {
+          "k": "Kết nối",
+          "v": "Bluetooth · Optical · HDMI"
+        },
+        {
+          "k": "Kích thước",
+          "v": "95 × 45 × 82 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "65 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Dàn chỉnh nằm trên",
+        "Class D tiết kiệm điện",
+        "Ắc quy 20Ah, sạc tự động"
+      ],
+      "colors": [
+        "Nâu",
+        "Vàng đồng",
+        "Đen"
+      ]
+    },
+    {
       "id": "pa-008r",
       "name": "PA 008R Reverb",
       "cat": "doi",
@@ -802,6 +864,68 @@
       "colors": [
         "Lưới vàng",
         "Lưới xám"
+      ]
+    },
+    {
+      "id": "pa-049r",
+      "name": "PA 049 Reverb",
+      "cat": "doi",
+      "badge": "5.500W",
+      "image": "images/pa-049r.webp",
+      "thumb": "images/pa-049r-sm.webp",
+      "featured": false,
+      "price": 12900000,
+      "priceLabel": "Giá bán lẻ",
+      "tagline": "Thiết kế thời thượng – Nâng giọng, nhẹ tiếng ca",
+      "chips": [
+        "Bass 40cm ×2",
+        "5.500W",
+        "Ắc quy 20Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "5.500W PM.PO"
+        },
+        {
+          "k": "Hệ loa",
+          "v": "3 loa 3 đường tiếng"
+        },
+        {
+          "k": "Bass",
+          "v": "40cm ×2"
+        },
+        {
+          "k": "Mid + Tweeter",
+          "v": "16cm ×1 + 8cm ×1"
+        },
+        {
+          "k": "Treble",
+          "v": "450 ×2"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "20Ah, sạc tự động"
+        },
+        {
+          "k": "Kích thước",
+          "v": "47 × 49 × 96 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "55 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Nâng giọng, hát nhẹ",
+        "Micro giảm hú",
+        "Ắc quy 20Ah, sạc tự động"
+      ],
+      "colors": [
+        "Đen – xanh",
+        "Xám",
+        "Vàng"
       ]
     },
     {
@@ -1280,6 +1404,62 @@
       ]
     },
     {
+      "id": "pa-908-lite",
+      "name": "PA 908 Lite",
+      "cat": "doi",
+      "badge": "3.000W",
+      "image": "images/pa-908-lite.webp",
+      "thumb": "images/pa-908-lite-sm.webp",
+      "featured": false,
+      "price": 8900000,
+      "priceLabel": "Giá bán lẻ",
+      "tagline": "Bass đôi uy lực – Nâng giọng, nhẹ tiếng ca",
+      "chips": [
+        "Bass 25cm ×2",
+        "3.000W",
+        "Ắc quy 20Ah"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "3.000W PM.PO"
+        },
+        {
+          "k": "Bass",
+          "v": "25cm ×2"
+        },
+        {
+          "k": "Treble",
+          "v": "350 ×1 + 250 ×1"
+        },
+        {
+          "k": "Ắc quy",
+          "v": "20Ah, sạc tự động"
+        },
+        {
+          "k": "Đi kèm",
+          "v": "2 micro UHF"
+        },
+        {
+          "k": "Kích thước",
+          "v": "45 × 47 × 80 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "37 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Nâng giọng, hát nhẹ",
+        "Micro giảm hú",
+        "Ắc quy 20Ah, sạc tự động"
+      ],
+      "colors": [
+        "Đen – lưới nâu"
+      ]
+    },
+    {
       "id": "pa-8800",
       "name": "PA 8800 Reverb",
       "cat": "tronbo",
@@ -1402,6 +1582,68 @@
       ]
     },
     {
+      "id": "pa-5600e",
+      "name": "PA 5600E Electric",
+      "cat": "don",
+      "badge": "Điện 220V",
+      "image": "images/pa-5600e.webp",
+      "thumb": "images/pa-5600e-sm.webp",
+      "featured": false,
+      "price": 10500000,
+      "priceLabel": "Giá niêm yết",
+      "tagline": "Bass 5 tấc uy lực – Vang số hát hay",
+      "chips": [
+        "Bass 50cm",
+        "5.000W",
+        "Điện 220V"
+      ],
+      "specs": [
+        {
+          "k": "Công suất",
+          "v": "5.000W PM.PO"
+        },
+        {
+          "k": "Bass",
+          "v": "50cm ×1"
+        },
+        {
+          "k": "Treble",
+          "v": "350 ×1 + 250 ×1"
+        },
+        {
+          "k": "Nguồn",
+          "v": "Điện 220V (không dùng ắc quy)"
+        },
+        {
+          "k": "Kết nối",
+          "v": "Bluetooth · USB · Optical · AUX · ARC"
+        },
+        {
+          "k": "Đi kèm",
+          "v": "2 micro UHF"
+        },
+        {
+          "k": "Kích thước",
+          "v": "55 × 57 × 91 cm"
+        },
+        {
+          "k": "Trọng lượng",
+          "v": "65 kg"
+        }
+      ],
+      "features": [
+        "Hiệu ứng vang số, dễ chỉnh hát hay",
+        "Micro UHF chống hú",
+        "Dùng điện 220V",
+        "Kết nối Bluetooth · USB · Optical · AUX · ARC"
+      ],
+      "colors": [
+        "Nâu đỏ",
+        "Đen",
+        "Xám trắng"
+      ]
+    },
+    {
       "id": "pa-3100r",
       "name": "PA 3100R",
       "cat": "xachtay",
@@ -1458,8 +1700,8 @@
         "Lưới hợp kim, sơn chống trầy"
       ],
       "colors": [
-        "Xám – lưới bạc",
-        "Đen – lưới đồng"
+        "Đen – lưới xám",
+        "Đen – lưới nâu"
       ]
     },
     {
