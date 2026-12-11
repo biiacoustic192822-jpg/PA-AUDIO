@@ -54,7 +54,7 @@ collections:
                   - { label: "Loa du lịch – xách tay", value: xachtay }
                   - { label: "Loa kéo bass đơn", value: don }
                   - { label: "Loa kéo bass đôi", value: doi }
-                  - { label: "Trọn bộ dàn chỉnh", value: tronbo }
+                  - { label: "Loa điện công suất lớn", value: tronbo }
               - { name: image, label: "Ảnh / poster sản phẩm", widget: image }
               - { name: thumb, label: "Ảnh nhỏ cho thẻ (không bắt buộc – để trống sẽ dùng ảnh trên)", widget: image, required: false }
               - { name: price, label: "Giá (đồng, chỉ số – 0 = hiện “Liên hệ”)", widget: number, value_type: int, min: 0, default: 0 }
